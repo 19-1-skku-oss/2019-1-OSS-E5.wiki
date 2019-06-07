@@ -1,0 +1,33 @@
+## **Every Day Activity**
+
+**2019, May 28**<br>
+---
+`jun-honey` **배상준(SangJun Pae)**<br>
+
+1. [Circular_linked_list.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add New data structure Circular linked list
+
+
+**2019, Jun 4**<br>
+---
+`jun-honey` **배상준(SangJun Pae)**<br>
+1. [Circular_linked_list.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) 처음에 잘못 된 사용자로 입력한것들 삭제하고 다시 커밋
+
+
+**2019, Jun 5**<br>
+---
+`jun-honey` **배상준(SangJun Pae)**<br>
+1. [Circular_linked_list.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add function to Circular list
+
+**2019, Jun 6**<br>
+---
+`jun-honey` **배상준(SangJun Pae)**<br>
+1. [Pyton/data_structure](https://github.com/19-1-skku-oss/2019-1-OSS-E5/tree/master/Python/data_structures) Organize folder and delete no need files, repeted python code(__init__ file)
+2. [basic_binary_tree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/graphs%20%26%20tree/binary%20tree/basic_binary_tree.py)  Add function and add comments
+3. [binary_search_tree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/graphs%20%26%20tree/binary%20tree/binary_search_tree.py) Add function and add comments
+
+**2019, Jun 7**<br>
+---
+`jun-honey` **배상준(SangJun Pae)**<br>
+1. [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5) Make new design for README.md home
+2. [Wiki member info](https://github.com/19-1-skku-oss/2019-1-OSS-E5/wiki/Project-member-information) Make new design for wiki
+3. [Wiki Every Day Activity](https://github.com/19-1-skku-oss/2019-1-OSS-E5/wiki/Every-Day-Activity) Make new wiki file to keep track of our activity 
