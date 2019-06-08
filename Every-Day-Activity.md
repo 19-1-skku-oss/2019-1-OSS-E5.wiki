@@ -31,3 +31,11 @@
 1. [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5) Make new design for README.md home
 2. [Wiki member info](https://github.com/19-1-skku-oss/2019-1-OSS-E5/wiki/Project-member-information) Make new design for wiki
 3. [Wiki Every Day Activity](https://github.com/19-1-skku-oss/2019-1-OSS-E5/wiki/Every-Day-Activity) Make new wiki file to keep track of our activity 
+
+
+**2019, Jun 7**<br>
+---
+`jun-honey` **배상준(SangJun Pae)**<br>
+1. [Wiki Home](https://github.com/19-1-skku-oss/2019-1-OSS-E5/wiki) Make wiki home
+2. [Wiki Project Milestone](https://github.com/19-1-skku-oss/2019-1-OSS-E5/wiki/Project-Milestone) Make Wiki Project Milestone
+
