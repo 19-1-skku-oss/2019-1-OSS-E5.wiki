@@ -37,4 +37,4 @@
 - Comments about others work.
 
 ## **2019, Jun 9 ~ Jun 11** <br>
-- prepare for presentation.
+- Prepare for presentation.
