@@ -49,6 +49,13 @@
 `jun-honey` **배상준(SangJun Pae)**<br>
 1. [Circular_linked_list.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add function to Circular list
 
+2. [factorial_recursion.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/factorial_recursion.py) 기존의 재귀를 이용한 팩토리얼 구하는 함수에서 정해진 숫자가 아닌 사용자가 직접 입력하는 부분 추가 및 한국어 주석 설명 추가. 
+
+3. [Fibonacci_recursion.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/Fibonacci_recursion.py) 기존 재귀 함수 버전의 피보나치 알고리즘의 isPositiveInteger 함수 return 방식을 학생들이 이해하기 쉽도록 풀어서 씀. + 한국어 설명 추가(피보나치 수열 공식)
+
+
+
+
 **2019, Jun 6**<br>
 ---
 `jun-honey` **배상준(SangJun Pae)**<br>
