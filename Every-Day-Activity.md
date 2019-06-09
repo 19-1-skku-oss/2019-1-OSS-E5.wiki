@@ -89,7 +89,7 @@
 3. [Wiki Every Day Activity](https://github.com/19-1-skku-oss/2019-1-OSS-E5/wiki/Every-Day-Activity) Make new wiki file to keep track of our activity 
 
 
-'pitlover` **김지영(JiYoung Kim)**<br>
+`pitlover` **김지영(JiYoung Kim)**<br>
 1. [PrimeCheck_basic.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/PrimeCheck_basic.py) 소수 체크하는 알고리즘의 가장 기본적인 버전 추가. + 단계적으로 조금더 나은 시간복잡도를 가지는 알고리즘으로 개선
 
 2. [PrimeCheck.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/PrimeCheck.py) 소수의 정의 및 성질 추가, 제곱근 사용법을 사용한 개선된 알고리즘으로 수정.
@@ -100,7 +100,7 @@
 
 **2019, Jun 8**<br>
 ---
-'pitlover` **김지영(JiYoung Kim)**<br>
+`pitlover` **김지영(JiYoung Kim)**<br>
 1. 사이트 초기 화면에서 지금까지 커밋한 내용을 maths_revised 폴더로 이동시켜 깔끔하게 정리.
 
 2. [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5) 지금까지 정리한 파일들을 README에 업로드.
