@@ -24,10 +24,24 @@
 
 2. 그 외 다른 [3n+1.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/3n%2B1.py), [FindMax.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/FindMax.py), [FindMIN.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/FindMin.py) 등 기존 작업 수정 및 완료. 
 
+
+**2019, Jun 3**<br>
+---
+`pitlover` **김지영(JiYoung Kim)**<br>
+1. [abs.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/abs.py) 절댓값을 구하는 함수의 한국어 설명 추가.
+
+2. [absMax.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/absMax.py) 각 배열 중에서 절댓값이 가장 큰 숫자를 프린트 해오기 알고리즘에 한국어 설명 추가.
+
 **2019, Jun 4**<br>
 ---
 `jun-honey` **배상준(SangJun Pae)**<br>
 1. [Circular_linked_list.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) 처음에 잘못 된 사용자로 입력한것들 삭제하고 다시 커밋
+
+2. [absMin.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/absMin.py) 절댓값이 가장 작은 값을 구하는 함수의 한국어 설명 추가.
+
+3. [average.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/average.py) 보다 이해도를 높이기 위해 학생들이 알기 쉬운 변수이름으로 수정, 함수 return value 값 수정 및 한국어 설명 추가.
+ 
+4. [factorial_Phyton.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/factorial_python.py) 팩토리얼 구하는 함수를 구현(일반적인 버전)
 
 
 **2019, Jun 5**<br>
