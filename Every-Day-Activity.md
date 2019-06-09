@@ -106,5 +106,6 @@
 2. [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5) 지금까지 정리한 파일들을 README에 업로드.
 
 **2019, Jun 10**<br>
+---
 `jun-honey` **배상준(SangJun Pae)**<br>
 1. [AVLtree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/graphs%20%26%20tree/binary%20tree/AVLtree.py) AVLtree 만들고, 함수추가, 설명추가
