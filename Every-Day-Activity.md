@@ -53,7 +53,11 @@
 
 3. [Fibonacci_recursion.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/Fibonacci_recursion.py) 기존 재귀 함수 버전의 피보나치 알고리즘의 isPositiveInteger 함수 return 방식을 학생들이 이해하기 쉽도록 풀어서 씀. + 한국어 설명 추가(피보나치 수열 공식)
 
+4. [modular_exponential.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/modular_exponential.py) 사용자에게 직접 입력받는 방식으로 수정.
 
+5. [greater_common_divisor.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/modular_exponential.py) 기존 파일의 오류로 인한 파이썬 문법 에러 수정, + 컴파일 에러 수정!!
+
+6. [simpson_rule.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/simpson_rule.py) 학생들에게 생소한 simpson  rule에 대한 이론적인 설명 추가 및 한국어 주석 추가. (수학적 이론 부분)
 
 
 **2019, Jun 6**<br>
