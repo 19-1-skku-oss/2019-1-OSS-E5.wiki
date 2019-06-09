@@ -71,6 +71,14 @@
 
 3. [binary_search_tree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/graphs%20%26%20tree/binary%20tree/binary_search_tree.py) Add function and add comments
 
+`pitlover` **김지영(JiYoung Kim)**<br>
+1. [simson_rule.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/simpson_rule.py) simson_rule.py 최종 수정 및 완료
+
+2. [trapzeoidal_rule.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/trapezoidal_rule.py) 학생들에게 생소한 trapzeoidal rule(사다리꼴 넓이 근사법) 설명 + 수학적 이론 + 한국어 설명.
+
+3. [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5) README에 implementation of maths file 개인 과업 항목 수정. 
+
+
 **2019, Jun 7**<br>
 ---
 `jun-honey` **배상준(SangJun Pae)**<br>
@@ -81,10 +89,18 @@
 3. [Wiki Every Day Activity](https://github.com/19-1-skku-oss/2019-1-OSS-E5/wiki/Every-Day-Activity) Make new wiki file to keep track of our activity 
 
 
-**2019, Jun 7**<br>
+'pitlover` **김지영(JiYoung Kim)**<br>
+1. [PrimeCheck_basic.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/PrimeCheck_basic.py) 소수 체크하는 알고리즘의 가장 기본적인 버전 추가. + 단계적으로 조금더 나은 시간복잡도를 가지는 알고리즘으로 개선
+
+2. [PrimeCheck.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/PrimeCheck.py) 소수의 정의 및 성질 추가, 제곱근 사용법을 사용한 개선된 알고리즘으로 수정.
+
+3. [find_lcm.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/find_lcm.py) 기존의 노가다식 최소공배수를 찾는 알고리즘에서 유클리드 호제법을 이용하여 좀 더 세련된 코드로 수정. 
+
+4. [find_gcd.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/find_gcd.py) 기존의 노가다식 최대공약수를 찾는 알고리즘에서 유클리드 호제법을 이용하여 좀 더 세련된 코드로 수정. 
+
+**2019, Jun 8**<br>
 ---
-`jun-honey` **배상준(SangJun Pae)**<br>
-1. [Wiki Home](https://github.com/19-1-skku-oss/2019-1-OSS-E5/wiki) Make wiki home
+'pitlover` **김지영(JiYoung Kim)**<br>
+1. 사이트 초기 화면에서 지금까지 커밋한 내용을 maths_revised 폴더로 이동시켜 깔끔하게 정리.
 
-2. [Wiki Project Milestone](https://github.com/19-1-skku-oss/2019-1-OSS-E5/wiki/Project-Milestone) Make Wiki Project Milestone
-
+2. [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5) 지금까지 정리한 파일들을 README에 업로드.
