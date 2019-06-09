@@ -7,6 +7,15 @@
 1. [Circular_linked_list.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add New data structure Circular linked list
 
 
+**2019, Jun 1**<br>
+---
+`pitlover` **김지영(JiYoung Kim)**<br>
+1. [3n+1.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/3n%2B1.py) 3n+1.py 파일에서 소스코드 설명 및 함수 return 값 수정.
+
+2. [FindMax.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/FindMax.py) 함수 가독성을 위해 함수 return 값을 바꾸고, 메인함수에 print 추가 및 코드 설명 주석 추가
+
+3. [FindMIN.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/FindMin.py) 함수 가독성을 위해 함수 return 값을 바꾸고, 메인함수에 print 추가 및 코드 설명 주석 추가
+
 **2019, Jun 4**<br>
 ---
 `jun-honey` **배상준(SangJun Pae)**<br>
