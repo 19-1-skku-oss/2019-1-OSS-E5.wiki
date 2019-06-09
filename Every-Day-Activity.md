@@ -16,6 +16,14 @@
 
 3. [FindMIN.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/FindMin.py) 함수 가독성을 위해 함수 return 값을 바꾸고, 메인함수에 print 추가 및 코드 설명 주석 추가
 
+
+**2019, Jun 2**<br>
+---
+`pitlover` **김지영(JiYoung Kim)**<br>
+1. [Hanoi.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/Hanoi.py) Hanoi.py에서 기존 파일을 대폭 갈아엎고, 재귀함수 사용법으로 기존 알고리즘 스타일을 바꿈. + 함수 이름, 파라미터 수정. 
+
+2. 그 외 다른 [3n+1.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/3n%2B1.py), [FindMax.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/FindMax.py), [FindMIN.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/FindMin.py) 등 기존 작업 수정 및 완료. 
+
 **2019, Jun 4**<br>
 ---
 `jun-honey` **배상준(SangJun Pae)**<br>
