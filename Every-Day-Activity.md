@@ -147,6 +147,12 @@
 
 2. [family tree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/tree/family%20tree.py) Family tree.py 를 새로 만들어, 이진트리가 아닌 일반적이 트리에 대해 설명
 
+3. [segment tree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/tree/binary%20tree/fenwick_tree.py) 세그먼트 트리 설명 추가 및 코드 상세 주석
+
+4. [lazy_segment_tree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/tree/binary%20tree/lazy_segment_tree.py) lazy propagation 하는 세그먼트 트리 설명 추가 및 코드 상세 주석
+
+5. [fenwick_tree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/tree/binary%20tree/fenwick_tree.py) fenwick tree 의 설명 및 코드 상세 주석
+
 `nicholas369` **임성근(Sunggeun Lim)**<br>
 
 1. [gh-pages](https://github.com/19-1-skku-oss/2019-1-OSS-E5/tree/gh-pages) 정적페이지 구현을 위해 gh-pages branch 설정 후, 파일들 수정
