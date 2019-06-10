@@ -6,6 +6,15 @@
 
 1. [Circular_linked_list.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add New data structure Circular linked list
 
+'nicholas369' **임성근(Sunggeun Lim)**<br>
+
+1.[priority_queue.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/queue/priority_queue.py) insertion과 함께 정렬을 하는 우선순위 큐 구현
+
+**2019, May 29**<br>
+---
+'nicholas369' **임성근(Sunggeun Lim)**<br>
+
+1.[queue_on_list.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/queue/queue_on_list.py) 기존 get함수에서 index설정오류를 수정
 
 **2019, Jun 1**<br>
 ---
@@ -31,6 +40,12 @@
 1. [abs.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/abs.py) 절댓값을 구하는 함수의 한국어 설명 추가.
 
 2. [absMax.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/absMax.py) 각 배열 중에서 절댓값이 가장 큰 숫자를 프린트 해오기 알고리즘에 한국어 설명 추가.
+
+'nicholas369' **임성근(Sunggeun Lim)**<br>
+
+1.[priority_queue.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/queue/priority_queue.py) 우선순위 큐의 index, range 설정오류 수정
+
+2.[README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/README.md) README파일에 우선순위 큐 구현사항 입력
 
 **2019, Jun 4**<br>
 ---
@@ -98,6 +113,15 @@
 
 4. [find_gcd.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/find_gcd.py) 기존의 노가다식 최대공약수를 찾는 알고리즘에서 유클리드 호제법을 이용하여 좀 더 세련된 코드로 수정. 
 
+'nicholas369' **임성근(Sunggeun Lim)**<br>
+
+1.[priority_queue.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/queue/priority_queue.py) 각 함수들을 설명하는 주석 입력
+
+2.[queue_on_list.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/queue/queue_on_list.py) 각 함수들을 설명하는 주석 입력
+
+3.[circular_queue.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/queue/circular_queue.py) 원형 큐 구현, 각 함수들을 설명하는 주석 입력
+
+
 **2019, Jun 8**<br>
 ---
 `pitlover` **김지영(JiYoung Kim)**<br>
@@ -105,7 +129,22 @@
 
 2. [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5) 지금까지 정리한 파일들을 README에 업로드.
 
+'nicholas369' **임성근(Sunggeun Lim)**<br>
+
+1.[index.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/index.md) 정적페이지 구현을 위해 index.md 생성
+
+**2019, Jun 9**<br>
+---
+'nicholas369' **임성근(Sunggeun Lim)**<br>
+
+1.[index.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/index.md) 정적페이지 구현을 위해 index.md에 내용 추가
+
+
 **2019, Jun 10**<br>
 ---
 `jun-honey` **배상준(SangJun Pae)**<br>
 1. [AVLtree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/graphs%20%26%20tree/binary%20tree/AVLtree.py) AVLtree 만들고, 함수추가, 설명추가
+
+'nicholas369' **임성근(Sunggeun Lim)**<br>
+
+1.[gh-pages](https://github.com/19-1-skku-oss/2019-1-OSS-E5/tree/gh-pages) 정적페이지 구현을 위해 gh-pages branch 설정 후, 파일들 수정
