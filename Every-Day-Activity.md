@@ -145,6 +145,8 @@
 `jun-honey` **배상준(SangJun Pae)**<br>
 1. [AVLtree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/graphs%20%26%20tree/binary%20tree/AVLtree.py) AVLtree 만들고, 함수추가, 설명추가
 
+2. [family tree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/tree/family%20tree.py) Family tree.py 를 새로 만들어, 이진트리가 아닌 일반적이 트리에 대해 설명
+
 `nicholas369` **임성근(Sunggeun Lim)**<br>
 
 1. [gh-pages](https://github.com/19-1-skku-oss/2019-1-OSS-E5/tree/gh-pages) 정적페이지 구현을 위해 gh-pages branch 설정 후, 파일들 수정
