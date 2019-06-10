@@ -5,7 +5,7 @@
 - Git ID: jaewan7599 <br>
 - Student ID : 2017312554 <br>
 - Email Adreess : jaewan7599@skku.edu <br>
-- Role : Team Leader, <br>
+- Role : Team Leader, Edit and add file to data structure(Create and modify BTree data sturcture)<br>
 
 **김지영(JiYoung Kim)** 
 - Git ID: pltlover <br>
