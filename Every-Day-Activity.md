@@ -163,3 +163,5 @@
 
 1. [is_Palindrome.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/is_Palindrome.py) is_palindrome의 정의와 연관성에 대한 주석, 설명
 2. [doubly_linked_list.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/doubly_linked_list.py) 함수 추가, 함수 수정, 메인함수, 설명추가, 예외처리
+3. [swapNodes.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/swapNodes.py) 함수 수정, 주석추가, 설명추가, 예외수정
+4. [singly_linked_list.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/singly_linked_list.py) 함수 수정, 주석추가, 설명추가
