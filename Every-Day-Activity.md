@@ -53,6 +53,9 @@
 
 3. [FindMIN.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/FindMin.py) 함수 가독성을 위해 함수 return 값을 바꾸고, 메인함수에 print 추가 및 코드 설명 주석 추가
 
+`jaewan7599` **문재완(Jaewan Moon)**<br>
+
+1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Complete implementation for InsertElement function by adding _insert function for BTree.c file
 
 **2019, Jun 2**<br>
 ---
@@ -61,6 +64,9 @@
 
 2. 그 외 다른 [3n+1.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/3n%2B1.py), [FindMax.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/FindMax.py), [FindMIN.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/FindMin.py) 등 기존 작업 수정 및 완료. 
 
+`jaewan7599` **문재완(Jaewan Moon)**<br>
+
+1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Complete implementation of splitChild function for BTree.c file
 
 **2019, Jun 3**<br>
 ---
