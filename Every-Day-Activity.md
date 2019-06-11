@@ -182,21 +182,21 @@
 
 `jaewan7599` **문재완(Jaewan Moon)**<br>
 
-1. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate structure of BTreeNode and BTree from BTree.c to BTree.py
+1. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.py) Translate structure of BTreeNode and BTree from BTree.c to BTree.py
 
-2. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate traverse function from BTree.c to BTree.py
+2. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.py) Translate traverse function from BTree.c to BTree.py
 
-3. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate search function from BTree.c to BTree.py
+3. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.py) Translate search function from BTree.c to BTree.py
 
-4. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate insert function from BTree.c to BTree.py
+4. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.py) Translate insert function from BTree.c to BTree.py
 
-5. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate balancing function from BTree.c to BTree.py
+5. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.py) Translate balancing function from BTree.c to BTree.py
 
-6. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate splitChild function from BTree.c to BTree.py
+6. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.py) Translate splitChild function from BTree.c to BTree.py
 
-7. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate removeElement function from BTree.c to BTree.py
+7. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.py) Translate removeElement function from BTree.c to BTree.py
 
-8. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Modify some bugs of BTree.py
+8. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.py) Modify some bugs of BTree.py
 
 **2019, Jun 8**<br>
 ---
@@ -235,17 +235,17 @@
 
 `jaewan7599` **문재완(Jaewan Moon)**<br>
 
-1. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate balancingAfterDel function from BTree.c to BTree.py
+1. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.py) Translate balancingAfterDel function from BTree.c to BTree.py
 
-2. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate borrowFromLeft function from BTree.c to BTree.py
+2. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.py) Translate borrowFromLeft function from BTree.c to BTree.py
 
-3. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate borrowFromRight function from BTree.c to BTree.py
+3. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.py) Translate borrowFromRight function from BTree.c to BTree.py
 
-4. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate merge function from BTree.c to BTree.py
+4. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.py) Translate merge function from BTree.c to BTree.py
 
 5. Update README.md
 
-6. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Modify some bugs of BTree.py
+6. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.py) Modify some bugs of BTree.py
 
 **2019, Jun 11**<br>
 ---
