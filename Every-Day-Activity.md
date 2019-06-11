@@ -4,7 +4,7 @@
 ---
 `jaewan7599` **문재완(Jaewan Moon)**<br>
 
-1. Make basic form of README.md
+1. [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/README.md) Make basic form of README.md
 
 **2019, May 28**<br>
 ---
@@ -85,7 +85,7 @@
 
 1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Complete implementation of removeElement function for BTree.c file
 
-2. Update README.md
+2. [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/README.md) Update README.md
 
 **2019, Jun 4**<br>
 ---
@@ -243,7 +243,7 @@
 
 4. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.py) Translate merge function from BTree.c to BTree.py
 
-5. Update README.md
+5. [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/README.md) Update README.md
 
 6. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.py) Modify some bugs of BTree.py
 
