@@ -127,13 +127,15 @@
 
 `jaewan7599` **문재완(Jaewan Moon)**<br>
 
-1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Complete implementation of merge function for BTree.c file
+1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Complete implementation of merge function for BTree.c
 
-2. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add getLevel function for visualization of BTree
+2. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add getLevel function for visualization of BTree.c
 
-3. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add getNumberofNode function for visualization of BTree
+3. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add getNumberofNode function for visualization of BTree.c
 
-4. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add mappingNodes function for visualization of BTree
+4. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add mappingNodes function for visualization of BTree.c
+
+5. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add printTree function for visualization of BTree.c
 
 **2019, Jun 6**<br>
 ---
@@ -161,7 +163,6 @@
 
 3. [Wiki Every Day Activity](https://github.com/19-1-skku-oss/2019-1-OSS-E5/wiki/Every-Day-Activity) Make new wiki file to keep track of our activity 
 
-
 `pitlover` **김지영(JiYoung Kim)**<br>
 1. [PrimeCheck_basic.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/PrimeCheck_basic.py) 소수 체크하는 알고리즘의 가장 기본적인 버전 추가. + 단계적으로 조금더 나은 시간복잡도를 가지는 알고리즘으로 개선
 
@@ -179,6 +180,23 @@
 
 3. [circular_queue.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/queue/circular_queue.py) 원형 큐 구현, 각 함수들을 설명하는 주석 입력
 
+`jaewan7599` **문재완(Jaewan Moon)**<br>
+
+1. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate structure of BTreeNode and BTree from BTree.c to BTree.py
+
+2. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate traverse function from BTree.c to BTree.py
+
+3. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate search function from BTree.c to BTree.py
+
+4. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate insert function from BTree.c to BTree.py
+
+5. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate balancing function from BTree.c to BTree.py
+
+6. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate splitChild function from BTree.c to BTree.py
+
+7. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate removeElement function from BTree.c to BTree.py
+
+8. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Modify some bugs of BTree.py
 
 **2019, Jun 8**<br>
 ---
