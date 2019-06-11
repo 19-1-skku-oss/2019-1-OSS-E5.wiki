@@ -233,6 +233,20 @@
 
 1. [gh-pages](https://github.com/19-1-skku-oss/2019-1-OSS-E5/tree/gh-pages) 정적페이지 구현을 위해 gh-pages branch 설정 후, 파일들 수정
 
+`jaewan7599` **문재완(Jaewan Moon)**<br>
+
+1. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate balancingAfterDel function from BTree.c to BTree.py
+
+2. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate borrowFromLeft function from BTree.c to BTree.py
+
+3. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate borrowFromRight function from BTree.c to BTree.py
+
+4. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Translate merge function from BTree.c to BTree.py
+
+5. Update README.md
+
+6. [BTree.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Modify some bugs of BTree.py
+
 **2019, Jun 11**<br>
 ---
 `jun-honey` **배상준(SangJun Pae)**<br>
