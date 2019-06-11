@@ -24,25 +24,25 @@
 
 `jaewan7599` **문재완(Jaewan Moon)**<br>
 
-1. [BTree.c]Make BTree_init function for BTree.c file
+1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Make BTree_init function for BTree.c file
 
 **2019, May 30**<br>
 ---
 `jaewan7599` **문재완(Jaewan Moon)**<br>
 
-1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add createNode function for BTree.c file
+1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Add createNode function for BTree.c file
 
-2. [BTree.c]() Add search function for BTree.c file 
+2. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Add search function for BTree.c file 
 
 **2019, May 31**<br>
 ---
 `jaewan7599` **문재완(Jaewan Moon)**<br>
 
-1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Complete implementation for search function for BTree.c file
+1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Complete implementation for search function for BTree.c file
 
-2. [BTree.c]() Add InsertElement function for BTree.c file 
+2. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Add InsertElement function for BTree.c file 
 
-3. [BTree.c]() Add balancing function for BTree.c file
+3. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Add balancing function for BTree.c file
 
 **2019, Jun 1**<br>
 ---
@@ -55,7 +55,7 @@
 
 `jaewan7599` **문재완(Jaewan Moon)**<br>
 
-1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Complete implementation for InsertElement function by adding _insert function for BTree.c file
+1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Complete implementation for InsertElement function by adding _insert function for BTree.c file
 
 **2019, Jun 2**<br>
 ---
@@ -66,7 +66,7 @@
 
 `jaewan7599` **문재완(Jaewan Moon)**<br>
 
-1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Complete implementation of splitChild function for BTree.c file
+1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Complete implementation of splitChild function for BTree.c file
 
 **2019, Jun 3**<br>
 ---
@@ -83,7 +83,7 @@
 
 `jaewan7599` **문재완(Jaewan Moon)**<br>
 
-1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Complete implementation of removeElement function for BTree.c file
+1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Complete implementation of removeElement function for BTree.c file
 
 2. Update README.md
 
@@ -101,13 +101,13 @@
 
 `jaewan7599` **문재완(Jaewan Moon)**<br>
 
-1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add balancingAfterDel function for implementation of removeElement function of BTree.c file
+1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Add balancingAfterDel function for implementation of removeElement function of BTree.c file
 
-2. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add borrowFromRight function for implementation of balancingAfterDel function of BTree.c file
+2. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Add borrowFromRight function for implementation of balancingAfterDel function of BTree.c file
 
-3. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add borrowFromLeft function for implementation of balancingAfterDel function of BTree.c file
+3. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Add borrowFromLeft function for implementation of balancingAfterDel function of BTree.c file
 
-4. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Complete implementation of balancingAfterDel function for implementation of removeElement function of BTree.c file
+4. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Complete implementation of balancingAfterDel function for implementation of removeElement function of BTree.c file
 
 **2019, Jun 5**<br>
 ---
@@ -127,15 +127,15 @@
 
 `jaewan7599` **문재완(Jaewan Moon)**<br>
 
-1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Complete implementation of merge function for BTree.c
+1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Complete implementation of merge function for BTree.c
 
-2. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add getLevel function for visualization of BTree.c
+2. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Add getLevel function for visualization of BTree.c
 
-3. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add getNumberofNode function for visualization of BTree.c
+3. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Add getNumberofNode function for visualization of BTree.c
 
-4. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add mappingNodes function for visualization of BTree.c
+4. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Add mappingNodes function for visualization of BTree.c
 
-5. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add printTree function for visualization of BTree.c
+5. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/BTree/BTree.c) Add printTree function for visualization of BTree.c
 
 **2019, Jun 6**<br>
 ---
