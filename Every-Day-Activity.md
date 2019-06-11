@@ -261,3 +261,5 @@
 7. [data_structures/graph/README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/graph/README.md) 그래프 폴더에 한국어 교안 완성
 8. [data_structures/tree/README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/tree/README.md) 트리 폴더에 트리 교안 완성
 9. [data_structures/tree/binary%20tree/README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/tree/binary%20tree/README.md) 이진 트리 폴더에 이진트리 교안 완성
+10. [data_structures/linked_list/README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/README.md) 연결리스트 폴더에 리스트 교안 완성
+11. [data_structures/heap/README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/heap/README.md) 힙 폴더에 힙 교안 완성
