@@ -81,6 +81,12 @@
 
 2. [README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/README.md) README파일에 우선순위 큐 구현사항 입력
 
+`jaewan7599` **문재완(Jaewan Moon)**<br>
+
+1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Complete implementation of removeElement function for BTree.c file
+
+2. Update README.md
+
 **2019, Jun 4**<br>
 ---
 `jun-honey` **배상준(SangJun Pae)**<br>
