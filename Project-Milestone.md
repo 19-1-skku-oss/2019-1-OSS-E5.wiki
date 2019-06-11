@@ -34,6 +34,7 @@
 ## **2019, Jun 6 ~ Jun 11** <br>
 - Make static page.
 - README.md , Wiki.
+- Make Korean README.md in each data structure file.
 - Comments about others work.
 
 ## **2019, Jun 9 ~ Jun 11** <br>
