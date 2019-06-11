@@ -255,3 +255,9 @@
 2. [doubly_linked_list.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/doubly_linked_list.py) 함수 추가, 함수 수정, 메인함수, 설명추가, 예외처리
 3. [swapNodes.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/swapNodes.py) 함수 수정, 주석추가, 설명추가, 예외수정
 4. [singly_linked_list.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/singly_linked_list.py) 함수 수정, 주석추가, 설명추가
+
+5. [trie.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/tree/trie.py) 폴더에 trie 자료구조 추가(설명, 코드, 메인테스트)
+6. [data_structures/README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/README.md) 자료구조 폴더에 한국어 교안 완성
+7. [data_structures/graph/README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/graph/README.md) 그래프 폴더에 한국어 교안 완성
+8. [data_structures/tree/README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/tree/README.md) 트리 폴더에 트리 교안 완성
+9. [data_structures/tree/binary%20tree/README.md](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/tree/binary%20tree/README.md) 이진 트리 폴더에 이진트리 교안 완성
