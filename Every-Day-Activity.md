@@ -125,6 +125,15 @@
 
 5. [simpson_rule.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/simpson_rule.py) 학생들에게 생소한 simpson  rule에 대한 이론적인 설명 추가 및 한국어 주석 추가. (수학적 이론 부분)
 
+`jaewan7599` **문재완(Jaewan Moon)**<br>
+
+1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Complete implementation of merge function for BTree.c file
+
+2. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add getLevel function for visualization of BTree
+
+3. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add getNumberofNode function for visualization of BTree
+
+4. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add mappingNodes function for visualization of BTree
 
 **2019, Jun 6**<br>
 ---
