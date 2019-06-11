@@ -97,8 +97,17 @@
 
 2. [average.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/average.py) 보다 이해도를 높이기 위해 학생들이 알기 쉬운 변수이름으로 수정, 함수 return value 값 수정 및 한국어 설명 추가.
  
-2. [factorial_Phyton.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/factorial_python.py) 팩토리얼 구하는 함수를 구현(일반적인 버전)
+3. [factorial_Phyton.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/maths_revised/factorial_python.py) 팩토리얼 구하는 함수를 구현(일반적인 버전)
 
+`jaewan7599` **문재완(Jaewan Moon)**<br>
+
+1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add balancingAfterDel function for implementation of removeElement function of BTree.c file
+
+2. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add borrowFromRight function for implementation of balancingAfterDel function of BTree.c file
+
+3. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add borrowFromLeft function for implementation of balancingAfterDel function of BTree.c file
+
+4. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Complete implementation of balancingAfterDel function for implementation of removeElement function of BTree.c file
 
 **2019, Jun 5**<br>
 ---
