@@ -1,5 +1,11 @@
 ## **Every Day Activity**
 
+**2019, May 7**<br>
+---
+'jaewan7599' **문재완(Jaewan Moon)**<br>
+
+1. Make basic form of README.md
+
 **2019, May 28**<br>
 ---
 `jun-honey` **배상준(SangJun Pae)**<br>
@@ -15,6 +21,28 @@
 `nicholas369` **임성근(Sunggeun Lim)**<br>
 
 1. [queue_on_list.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/queue/queue_on_list.py) 기존 get함수에서 index설정오류를 수정
+
+'jaewan7599' **문재완(Jaewan Moon)**<br>
+
+1. [BTree.c]Make BTree_init function for BTree.c file
+
+**2019, May 30**<br>
+---
+`jaewan7599` **문재완(Jaewan Moon)**<br>
+
+1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Add createNode function for BTree.c file
+
+2. [BTree.c]() Add search function for BTree.c file 
+
+**2019, May 31**<br>
+---
+`jaewan7599` **문재완(Jaewan Moon)**<br>
+
+1. [BTree.c](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/linked_list/Circular_linked_list.py) Complete implementation for search function for BTree.c file
+
+2. [BTree.c]() Add InsertElement function for BTree.c file 
+
+3. [BTree.c]() Add balancing function for BTree.c file
 
 **2019, Jun 1**<br>
 ---
