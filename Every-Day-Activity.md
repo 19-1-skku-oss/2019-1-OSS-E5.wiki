@@ -2,7 +2,7 @@
 
 **2019, May 7**<br>
 ---
-'jaewan7599' **문재완(Jaewan Moon)**<br>
+`jaewan7599` **문재완(Jaewan Moon)**<br>
 
 1. Make basic form of README.md
 
@@ -22,7 +22,7 @@
 
 1. [queue_on_list.py](https://github.com/19-1-skku-oss/2019-1-OSS-E5/blob/master/Python/data_structures/queue/queue_on_list.py) 기존 get함수에서 index설정오류를 수정
 
-'jaewan7599' **문재완(Jaewan Moon)**<br>
+`jaewan7599` **문재완(Jaewan Moon)**<br>
 
 1. [BTree.c]Make BTree_init function for BTree.c file
 
